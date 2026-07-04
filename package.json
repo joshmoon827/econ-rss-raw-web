@@ -1,0 +1,16 @@
+{
+  "name": "econ-rss-raw-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "start:v2": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "newsapi": "^2.4.1"
+  }
+}
